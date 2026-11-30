@@ -54,7 +54,7 @@ function add(t,c,h){var d=D.createElement("div");d.className="m "+c;h?d.innerHTM
 function reply(q){
   var s=q.toLowerCase().replace(/ё/g,"е");
   for(var i=0;i<KB.length;i++)for(var j=0;j<KB[i][1].length;j++)if(s.indexOf(KB[i][1][j])>-1)return KB[i][2];
-  if(/привет|здравств|добр/.test(s))return"Здравствуйте! Выберите вопрос ниже или напишите свой.";
+  if(/привет|здравств|добр|хай/.test(s))return"Здравствуйте! Выберите вопрос ниже или напишите свой.";
   return"Точного ответа у меня нет, лучше уточнить у мастера."+CT;
 }
 function ask(q){
